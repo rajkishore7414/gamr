@@ -3,7 +3,6 @@ export default class GameStatus {
   constructor(scene) {
     this.scene = scene;
 
-    // Texts we need to update later
     this.timerText = null;
     this.minValue = null;
     this.maxValue = null;
@@ -69,7 +68,6 @@ export default class GameStatus {
       .setOrigin(0.5);
 
     this.coin.on("pointerup", () => {
-      console.log("Coin tapped — open coin popup");
     });
 
     this.container.add([coinGlow, this.coin, this.coinText]);
@@ -136,7 +134,6 @@ export default class GameStatus {
       .setInteractive({ useHandCursor: true });
 
     this.menuButton.on("pointerup", () => {
-      console.log("Menu tapped — open menu popup");
     });
 
     this.container.add(this.menuButton);
